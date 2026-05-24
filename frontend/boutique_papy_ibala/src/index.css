@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", "Times New Roman", serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #050505;
+  --color-gold: #c8a96b;
+  --color-gold-soft: #ead6b0;
+  --color-paper: #f6f1e8;
+}
+
+:root {
+  color: #111111;
+  background:
+    radial-gradient(circle at top, rgba(200, 169, 107, 0.2), transparent 32%),
+    linear-gradient(180deg, #ffffff 0%, #f7f4ee 100%);
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(18px);
+}
+
+.gold-ring {
+  box-shadow: 0 0 0 1px rgba(200, 169, 107, 0.18);
+}
